@@ -54,14 +54,14 @@ export default function SearchForm() {
 
             <div className="resultGrid">
               <div className="resultCard">
-                <h2 className="sectionTitle">Personal & I‑98</h2>
+                <h2 className="sectionTitle">Personal & I‑94</h2>
                 <div className="fieldRow"><span className="fieldLabel">First Name</span><span className="fieldValue">{record.firstName || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Last Name</span><span className="fieldValue">{record.lastName || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Date of Birth</span><span className="fieldValue">{record.dateOfBirth || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Passport Number</span><span className="fieldValue">{record.passportNumber || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Citizenship</span><span className="fieldValue">{record.citizenship || '-'}</span></div>
                 <div className="divider" />
-                <div className="fieldRow"><span className="fieldLabel">I‑98 Number</span><span className="fieldValue">{record.i98Number || '-'}</span></div>
+                <div className="fieldRow"><span className="fieldLabel">I‑94 Number</span><span className="fieldValue">{record.i98Number || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Issue Date</span><span className="fieldValue">{record.issueDate || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Expiry Date</span><span className="fieldValue">{record.expiryDate || '-'}</span></div>
                 <div className="fieldRow"><span className="fieldLabel">Class of Admission</span><span className="fieldValue">{record.classOfAdmission || '-'}</span></div>
