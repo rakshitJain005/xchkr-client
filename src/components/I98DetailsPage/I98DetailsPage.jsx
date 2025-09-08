@@ -113,7 +113,7 @@ export default function I98Details() {
     return (
       <div className="i98-container">
         <div className="i98-grid">
-          <div className="i98-card">Loading I-98…</div>
+          <div className="i98-card">Loading I-94…</div>
           <div className="li-card">
             <h2 className="li-title">LinkedIn</h2>
             {(li.name || li.email || li.picture) ? (
@@ -153,7 +153,7 @@ export default function I98Details() {
       <div className="i98-grid">
         {/* Left: I-98 (and personal) details displayed as read-only fields (not inputs) */}
         <div className="i98-card">
-          <h1 className="i98-title">I-98 Details</h1>
+          <h1 className="i98-title">I-94 Details</h1>
 
           <div className="field-row"><span className="field-label">First Name</span><span className="field-value">{firstName || "-"}</span></div>
           <div className="field-row"><span className="field-label">Last Name</span><span className="field-value">{lastName || "-"}</span></div>
@@ -163,7 +163,7 @@ export default function I98Details() {
 
           <div className="divider" />
 
-          <div className="field-row"><span className="field-label">I-98 Number</span><span className="field-value">{formData.i98Number || "-"}</span></div>
+          <div className="field-row"><span className="field-label">I-94 Number</span><span className="field-value">{formData.i98Number || "-"}</span></div>
           <div className="field-row"><span className="field-label">Issue Date</span><span className="field-value">{formData.issueDate || "-"}</span></div>
           <div className="field-row"><span className="field-label">Expiry Date</span><span className="field-value">{formData.expiryDate || "-"}</span></div>
           <div className="field-row"><span className="field-label">Class of Admission</span><span className="field-value">{formData.classOfAdmission || "-"}</span></div>
