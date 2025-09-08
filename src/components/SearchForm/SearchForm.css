@@ -1,0 +1,67 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 2rem;
+}
+.card {
+  width: 100%;
+  max-width: 860px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+}
+.title { font-size: 1.5rem; font-weight: 700; margin: 0 0 .25rem; }
+.subtitle { font-size: .95rem; color: #4a5568; margin: 0 0 1rem; }
+.formRow { display: grid; grid-template-columns: 1fr auto; gap: .75rem; }
+.input {
+  width: 100%;
+  padding: .65rem .75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.searchBtn {
+  padding: .65rem 1rem;
+  background: #0ea5e9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.searchBtn:disabled { opacity: .7; cursor: not-allowed; }
+.searchBtn:hover:not(:disabled) { background: #0284c7; }
+.error { margin-top: .75rem; color: #b91c1c; background: #fee2e2; border: 1px solid #ef4444; padding: .6rem .75rem; border-radius: 8px; }
+
+/* Results */
+.resultWrap { margin-top: 1rem; }
+.resultHeader { display:flex; justify-content: space-between; align-items:center; margin-bottom: .75rem; }
+.badge { display:inline-block; background:#e0e7ff; color:#1e3a8a; font-weight:700; padding:.35rem .6rem; border-radius:999px; font-size:.85rem; }
+.resultGrid { display:grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.resultCard { background:#f9fafb; border:1px solid #e5e7eb; border-radius:12px; padding:1rem 1.25rem; }
+.sectionTitle { font-size:1.05rem; font-weight:700; margin:0 0 .75rem; }
+.fieldRow { display:grid; grid-template-columns: 170px 1fr; gap:.5rem; padding:.35rem 0; }
+.fieldLabel { color:#475569; font-weight:600; }
+.fieldValue { color:#111827; }
+.divider { height:1px; background:#e5e7eb; margin:.5rem 0 .75rem; }
+
+/* LinkedIn mini card */
+.liRow { display:flex; align-items:center; gap:.75rem; }
+.liAvatar { width:48px; height:48px; border-radius:50%; object-fit:cover; }
+.liAvatarFallback { width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:#e2e8f0; color:#1f2937; font-weight:700; }
+.liName { font-weight:700; }
+.liEmail { color:#334155; font-size:.95rem; }
+.liEmpty { padding:.6rem .75rem; background:#f1f5f9; border:1px dashed #cbd5e1; border-radius:8px; color:#334155; }
+
+/* Meta */
+.metaRow { margin-top: .75rem; display:flex; gap:.75rem; align-items:center; }
+.metaLabel { color:#475569; font-weight:600; }
+.metaValue { color:#111827; }
+
+@media (max-width: 768px) {
+  .resultGrid { grid-template-columns: 1fr; }
+}

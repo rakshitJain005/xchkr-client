@@ -1,0 +1,95 @@
+.registration-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 2.5rem;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.registration-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.registration-subtitle {
+  font-size: 0.875rem;
+  text-align: center;
+  color: #4a5568;
+  margin-bottom: 1rem;
+}
+
+.registration-form-group {
+  margin-bottom: 1rem;
+}
+
+.registration-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2d3748;
+  margin-bottom: 0.25rem;
+}
+
+.registration-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.registration-linkedin-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.registration-submit-button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.registration-success-message {
+  margin-top: 1rem;
+  text-align: center;
+  color: #16a34a;
+}
+.alertSuccess {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: .75rem 0 1rem;
+  padding: .6rem .75rem;
+  background: #ecfdf5; /* green-50 */
+  border: 1px solid #10b981; /* emerald-500 */
+  color: #065f46; /* emerald-900 */
+  border-radius: 8px;
+}
+.alertText { flex: 1; }
+.alertClose {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: #065f46;
+  cursor: pointer;
+}
